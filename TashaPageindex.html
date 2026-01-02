@@ -1,0 +1,514 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Tasha Vincent — Child Development Entrepreneur. Services, businesses, and partnership opportunities." />
+  <title>Tasha Vincent | Child Development Entrepreneur</title>
+  <style>
+    :root{
+      --bg:#0b0f14;
+      --card:#111826;
+      --muted:#9aa4b2;
+      --text:#e8eef6;
+      --brand:#6ee7ff;
+      --brand2:#a78bfa;
+      --ring:rgba(110,231,255,.25);
+      --border:rgba(232,238,246,.12);
+      --shadow: 0 10px 30px rgba(0,0,0,.35);
+      --radius:16px;
+      --max:1100px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+      background:
+        radial-gradient(1200px 600px at 15% -10%, rgba(110,231,255,.20), transparent 60%),
+        radial-gradient(900px 500px at 95% 10%, rgba(167,139,250,.18), transparent 60%),
+        radial-gradient(700px 500px at 50% 110%, rgba(110,231,255,.10), transparent 60%),
+        var(--bg);
+      color:var(--text);
+      line-height:1.5;
+    }
+    a{color:inherit}
+    .wrap{max-width:var(--max); margin:0 auto; padding:28px 18px 80px}
+    header{
+      position:sticky; top:0; z-index:50;
+      backdrop-filter: blur(10px);
+      background: linear-gradient(to bottom, rgba(11,15,20,.82), rgba(11,15,20,.55));
+      border-bottom: 1px solid rgba(232,238,246,.06);
+    }
+    .nav{
+      max-width:var(--max);
+      margin:0 auto;
+      padding:12px 18px;
+      display:flex; align-items:center; justify-content:space-between; gap:12px;
+    }
+    .brand{
+      display:flex; align-items:center; gap:10px; text-decoration:none;
+      font-weight:650; letter-spacing:.2px;
+    }
+    .dot{
+      width:12px; height:12px; border-radius:999px;
+      background: linear-gradient(135deg, var(--brand), var(--brand2));
+      box-shadow: 0 0 0 6px rgba(110,231,255,.08);
+    }
+    .navlinks{
+      display:flex; flex-wrap:wrap; gap:10px;
+    }
+    .navlinks a{
+      text-decoration:none;
+      padding:8px 10px;
+      border-radius:999px;
+      border:1px solid rgba(232,238,246,.10);
+      background: rgba(17,24,38,.35);
+      color: rgba(232,238,246,.92);
+      font-size: 13px;
+    }
+    .navlinks a:hover{border-color: rgba(110,231,255,.35); box-shadow: 0 0 0 4px var(--ring)}
+    .hero{padding:34px 0 18px}
+    .hero-grid{
+      display:grid;
+      grid-template-columns: 1.2fr .8fr;
+      gap:18px;
+      align-items:stretch;
+    }
+    @media (max-width: 900px){
+      .hero-grid{grid-template-columns:1fr}
+      header{position:relative}
+    }
+    .card{
+      background: rgba(17,24,38,.70);
+      border: 1px solid rgba(232,238,246,.10);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+    .hero-card{padding:26px}
+    h1{
+      margin:0 0 10px;
+      font-size: clamp(28px, 4vw, 44px);
+      line-height:1.1;
+      letter-spacing:-.6px;
+    }
+    .subtitle{
+      margin:0 0 18px;
+      color: var(--muted);
+      font-size: 16px;
+      max-width: 68ch;
+    }
+    .pill-row{display:flex; flex-wrap:wrap; gap:10px; margin: 14px 0 0}
+    .pill{
+      display:inline-flex; align-items:center; gap:8px;
+      padding:10px 12px;
+      border-radius:999px;
+      text-decoration:none;
+      font-weight:600;
+      font-size: 14px;
+      border: 1px solid rgba(232,238,246,.12);
+      background: rgba(11,15,20,.35);
+    }
+    .pill.primary{
+      background: linear-gradient(135deg, rgba(110,231,255,.18), rgba(167,139,250,.16));
+      border-color: rgba(110,231,255,.28);
+    }
+    .pill:hover{box-shadow: 0 0 0 4px var(--ring)}
+    .hero-side{padding:22px}
+    .kicker{font-size:12px; color: var(--muted); letter-spacing:.12em; text-transform:uppercase}
+    .mini{
+      margin-top:12px;
+      display:grid;
+      gap:10px;
+    }
+    .mini .item{
+      padding:12px 12px;
+      border-radius: 14px;
+      border: 1px solid rgba(232,238,246,.10);
+      background: rgba(11,15,20,.30);
+    }
+    .item strong{display:block; font-size:14px; margin-bottom:4px}
+    .item span{color: var(--muted); font-size:13px}
+    .section{margin-top:22px}
+    .section h2{
+      margin:0 0 10px;
+      font-size: 18px;
+      letter-spacing:-.2px;
+    }
+    .grid{
+      display:grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap:14px;
+    }
+    @media (max-width: 900px){ .grid{grid-template-columns:1fr} }
+    .svc{padding:16px}
+    .svc h3{margin:0 0 6px; font-size:16px}
+    .meta{color: var(--muted); font-size:13px; margin:0 0 10px}
+    .desc{margin:0 0 12px; color: rgba(232,238,246,.92)}
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center; gap:8px;
+      padding:10px 12px;
+      border-radius: 12px;
+      border: 1px solid rgba(232,238,246,.12);
+      background: rgba(11,15,20,.35);
+      text-decoration:none;
+      font-weight:600;
+      font-size: 14px;
+      width: fit-content;
+    }
+    .btn:hover{border-color: rgba(110,231,255,.35); box-shadow: 0 0 0 4px var(--ring)}
+    .two-col{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:14px;
+    }
+    @media (max-width: 900px){ .two-col{grid-template-columns:1fr} }
+    .pad{padding:18px}
+    .muted{color: var(--muted)}
+    .list{
+      margin:10px 0 0; padding:0; list-style:none; display:grid; gap:10px;
+    }
+    .list li{
+      padding:12px 12px;
+      border-radius: 14px;
+      border: 1px solid rgba(232,238,246,.10);
+      background: rgba(11,15,20,.30);
+    }
+    footer{
+      margin-top:24px;
+      padding-top:18px;
+      border-top: 1px solid rgba(232,238,246,.10);
+      color: var(--muted);
+      font-size: 13px;
+      display:flex;
+      flex-wrap:wrap;
+      gap:10px;
+      align-items:center;
+      justify-content:space-between;
+    }
+    .sr{position:absolute; left:-9999px}
+    .tag{
+      display:inline-flex; align-items:center; gap:8px;
+      font-size:12px;
+      padding:6px 10px;
+      border-radius:999px;
+      border:1px solid rgba(232,238,246,.12);
+      background: rgba(11,15,20,.35);
+      color: rgba(232,238,246,.9);
+      margin-right:8px;
+    }
+    .anchor{scroll-margin-top:84px}
+    .small-note{font-size:12px; color: var(--muted); margin-top:8px}
+    .hr{height:1px; background: rgba(232,238,246,.10); margin:14px 0}
+    .icon{
+      width:18px; height:18px; display:inline-block; vertical-align:-3px;
+      fill: currentColor;
+    }
+  
+    /* Contact form */
+    .form{
+      display:grid;
+      gap:10px;
+      max-width: 720px;
+    }
+    .row2{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:10px;
+    }
+    @media (max-width: 700px){ .row2{grid-template-columns:1fr} }
+    label{font-size:13px; color: rgba(232,238,246,.90); font-weight:600}
+    input, textarea{
+      width:100%;
+      padding:12px 12px;
+      border-radius: 12px;
+      border: 1px solid rgba(232,238,246,.12);
+      background: rgba(11,15,20,.35);
+      color: var(--text);
+      outline:none;
+      font-size:16px; /* mobile-friendly */
+    }
+    textarea{min-height: 120px; resize: vertical}
+    input:focus, textarea:focus{
+      border-color: rgba(110,231,255,.35);
+      box-shadow: 0 0 0 4px var(--ring);
+    }
+    .submit{
+      appearance:none;
+      cursor:pointer;
+      padding:12px 14px;
+      border-radius: 12px;
+      border: 1px solid rgba(110,231,255,.28);
+      background: linear-gradient(135deg, rgba(110,231,255,.18), rgba(167,139,250,.16));
+      color: rgba(232,238,246,.98);
+      font-weight:700;
+      font-size: 15px;
+      width: fit-content;
+    }
+    .submit:hover{box-shadow: 0 0 0 4px var(--ring)}
+    .hint{font-size:12px; color: var(--muted); margin-top:6px}
+
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <a class="brand" href="#top">
+        <span class="dot" aria-hidden="true"></span>
+        <span>Tasha Vincent</span>
+      </a>
+      <nav class="navlinks" aria-label="Primary">
+        <a href="#services">Services</a>
+        <a href="#businesses">Businesses</a>
+        <a href="#partners">Partnerships</a>
+        <a href="#proof">Proof</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="wrap">
+    <section class="hero">
+      <div class="hero-grid">
+        <div class="card hero-card">
+          <!-- EDIT: Headline / Title -->
+          <div class="kicker">Child Development Entrepreneur</div>
+          <!-- EDIT: Your name -->
+          <h1>Tasha Vincent</h1>
+          <p class="subtitle">
+            <!-- EDIT: Short bio (1–2 sentences) -->
+            I’m passionate about creating positive, developmentally-supportive experiences for children and their families—through care, creative programming, and thoughtfully designed play environments.
+          </p>
+
+          <!-- EDIT: Quick links (Booking, Resume PDF, etc.) -->
+          <div class="pill-row">
+            <!-- Replace the # links below with your real URLs -->
+            <a class="pill primary" href="#contact">Contact / Inquiries</a>
+            <a class="pill" href="#" target="_blank" rel="noreferrer">Book a Call</a>
+            <a class="pill" href="#" target="_blank" rel="noreferrer">Download Resume (PDF)</a>
+          </div>
+
+          <p class="small-note">
+            Tip: You can keep this as your “everything in one place” page. Swap the placeholder links anytime.
+          </p>
+        </div>
+
+        <aside class="card hero-side">
+          <div class="kicker">At a glance</div>
+          <div class="mini">
+            <div class="item">
+              <strong>Focus</strong>
+              <span>Infants, toddlers, and youth development (4–19)</span>
+            </div>
+            <div class="item">
+              <strong>Strengths</strong>
+              <span>Early childhood development • behavior science • environmental psychology</span>
+            </div>
+            <div class="item">
+              <strong>Availability</strong>
+              <span>Services + collaborations • local and remote planning support</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="services" class="section anchor">
+      <!-- EDIT: Services section (titles, ages, descriptions, links) -->
+      <h2>Services</h2>
+      <div class="grid">
+        <article class="card svc">
+          <h3>In-Home Daycare</h3>
+          <p class="meta">Infants &amp; toddlers • nurturing routines • development-centered care</p>
+          <p class="desc">
+            Safe, consistent care with a focus on positive experiences, regulation, and age-appropriate learning through play.
+          </p>
+          <a class="btn" href="#" target="_blank" rel="noreferrer">Learn more</a>
+          <!-- EDIT: Replace this link -->
+          <div class="small-note">Replace this link with your daycare info or intake form.</div>
+        </article>
+
+        <article class="card svc">
+          <h3>Kidz Artzy Crafts</h3>
+          <p class="meta">Ages 4–19 • creative programs • events &amp; sessions</p>
+          <p class="desc">
+            Hands-on art and craft experiences designed to build confidence, creativity, fine-motor skills, and joyful connection.
+          </p>
+          <a class="btn" href="#" target="_blank" rel="noreferrer">View programs</a>
+          <!-- EDIT: Replace this link -->
+          <div class="small-note">Replace this link with your gallery, schedule, or booking page.</div>
+        </article>
+
+        <article class="card svc">
+          <h3>Play Area Organization</h3>
+          <p class="meta">Daycares &amp; parents • functional setup • behavior-supportive environments</p>
+          <p class="desc">
+            I organize and optimize play spaces to reduce overwhelm, support independence, and encourage meaningful engagement.
+          </p>
+          <a class="btn" href="#" target="_blank" rel="noreferrer">Get a quote</a>
+          <!-- EDIT: Replace this link -->
+          <div class="small-note">Replace this link with your quote form or email.</div>
+        </article>
+      </div>
+    </section>
+
+    <section id="businesses" class="section anchor">
+      <!-- EDIT: Business section (your nutrition business name, description, link) -->
+      <h2>Business</h2>
+      <div class="two-col">
+        <div class="card pad">
+          <span class="tag">Functional Nutrition</span>
+          <h3 style="margin:10px 0 6px">Functional Nutrition Counselor</h3>
+          <p class="muted" style="margin:0 0 10px">
+            Lifestyle-based support to help clients clarify health goals and build practical routines that stick.
+          </p>
+          <a class="btn" href="#" target="_blank" rel="noreferrer">Visit website</a>
+          <!-- EDIT: Replace this link -->
+          <div class="small-note">Replace with your nutrition business site or booking link.</div>
+        </div>
+
+        <div class="card pad">
+          <div class="kicker">How I work</div>
+          <ul class="list">
+            <li><strong>Clear outcomes</strong><span class="muted"> — define a target and what “better” means.</span></li>
+            <li><strong>Simple systems</strong><span class="muted"> — routines that fit real life.</span></li>
+            <li><strong>Supportive environments</strong><span class="muted"> — spaces that make good choices easier.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="partners" class="section anchor">
+      <!-- EDIT: Partnerships section (what you want, what you bring, collaboration types) -->
+      <h2>Partnerships &amp; Collaboration</h2>
+      <div class="card pad">
+        <p style="margin:0 0 10px">
+          I’m looking to collaborate with professionals who are building <strong>creative spaces for kids to play and develop</strong>.
+          I bring extensive experience in <strong>early childhood development</strong>, <strong>behavior science</strong>, and a deep interest in
+          <strong>environmental psychology</strong> (how environments shape behavior, learning, and well-being).
+        </p>
+
+        <div class="hr"></div>
+
+        <div class="grid" style="grid-template-columns: repeat(3, 1fr);">
+          <div class="card svc" style="box-shadow:none; background: rgba(11,15,20,.25);">
+            <h3>Play space design</h3>
+            <p class="meta">Daycares • homes • studios</p>
+            <p class="desc">Layout, flow, zones, and materials that support development and ease.</p>
+          </div>
+          <div class="card svc" style="box-shadow:none; background: rgba(11,15,20,.25);">
+            <h3>Program partnerships</h3>
+            <p class="meta">After-school • events • pop-ups</p>
+            <p class="desc">Art/craft programming and workshops aligned with age and skill-building.</p>
+          </div>
+          <div class="card svc" style="box-shadow:none; background: rgba(11,15,20,.25);">
+            <h3>Family resources</h3>
+            <p class="meta">Guides • toolkits • community</p>
+            <p class="desc">Collaborative content and resources that help families thrive.</p>
+          </div>
+        </div>
+
+        <p class="small-note">
+          If you’re building something adjacent, send a quick intro with your idea + who it serves.
+        </p>
+      </div>
+    </section>
+
+    <section id="proof" class="section anchor">
+      <!-- EDIT: Proof section (credentials, testimonials, media links) -->
+      <h2>Proof</h2>
+      <div class="two-col">
+        <div class="card pad">
+          <div class="kicker">Credentials</div>
+          <ul class="list">
+            <li><strong>[Add credential]</strong><span class="muted"> — e.g., certifications, training, licenses.</span></li>
+            <li><strong>[Add credential]</strong><span class="muted"> — e.g., relevant coursework or specialization.</span></li>
+            <li><strong>[Add credential]</strong><span class="muted"> — e.g., years of experience / focus areas.</span></li>
+          </ul>
+          <div class="small-note">Replace the brackets with your real items.</div>
+        </div>
+
+        <div class="card pad">
+          <div class="kicker">Testimonials / Media</div>
+          <ul class="list">
+            <li><strong>“[Short quote here]”</strong><span class="muted"> — Parent / Partner Name</span></li>
+            <li><strong>“[Short quote here]”</strong><span class="muted"> — Organization / Client</span></li>
+            <li><strong>[Feature or press link]</strong><span class="muted"> — Podcast / article / reel</span></li>
+          </ul>
+          <div class="small-note">Add 1–3 strong proof points; keep it tight.</div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="contact" class="section anchor">
+      <h2>Contact</h2>
+      <div class="card pad">
+        <!-- EDIT: Contact form setup -->
+        <p class="muted" style="margin:0 0 12px">
+          Send a message using the form below, or use the quick links.
+        </p>
+
+        <!--
+          HOW TO MAKE THE FORM WORK (2 minutes):
+          1) Create a free Formspree form (or similar) and copy your endpoint URL.
+          2) Replace the action URL below (https://formspree.io/f/XXXXXXX) with your real endpoint.
+          Formspree: https://formspree.io
+        -->
+        <form class="form" method="POST" action="https://formspree.io/f/XXXXXXX">
+          <div class="row2">
+            <div>
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" autocomplete="name" required />
+            </div>
+            <div>
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" autocomplete="email" required />
+            </div>
+          </div>
+
+          <div>
+            <label for="subject">Subject</label>
+            <input id="subject" name="subject" type="text" placeholder="Service inquiry, partnership idea, etc." />
+          </div>
+
+          <div>
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Tell me a little about what you're looking for…" required></textarea>
+          </div>
+
+          <!-- Optional: where to redirect after submit (set to your thank-you URL) -->
+          <!-- <input type="hidden" name="_redirect" value="https://your-site.netlify.app/thanks" /> -->
+
+          <button class="submit" type="submit">Send message</button>
+          <div class="hint">Tip: If you prefer email-only, you can remove the form and keep the links.</div>
+        </form>
+
+        <div class="hr"></div>
+
+        <!-- EDIT: Quick contact links -->
+        <div class="pill-row">
+          <a class="pill primary" href="mailto:youremail@example.com">Email</a>
+          <a class="pill" href="#" target="_blank" rel="noreferrer">Booking Link</a>
+          <a class="pill" href="#" target="_blank" rel="noreferrer">Instagram</a>
+          <a class="pill" href="#" target="_blank" rel="noreferrer">LinkedIn</a>
+        </div>
+
+        <div class="small-note">
+          If you want the form to go to your email inbox: use Formspree (free) or Netlify Forms (requires git-based deploy).
+        </div>
+      </div>
+    </section>
+
+
+<footer>
+      <div>© <span id="year"></span> Tasha Vincent • One-page hub</div>
+      <div>Built as a lightweight static site (free to host).</div>
+    </footer>
+  </main>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
